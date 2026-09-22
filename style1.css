@@ -1,0 +1,51 @@
+body {
+margin: 0;
+background-color: #c2bebe;
+font-family: Arial, sans-serif;
+}
+.page {
+width: 800px;
+min-height: 1000px;
+margin: 30px auto;
+padding: 60px;
+background-color: white;
+}
+.intro {
+ font-size: 17px;
+line-height: 1.8;
+}
+.intro p {
+margin-bottom: 25px;
+}
+.big-letter {
+ float: left;
+ font-family: monospace;
+ font-size: 100px;
+ font-weight: bold;
+ line-height: 0.9;
+margin-right: 12px;
+}
+.center {
+text-align: center;
+}
+.equals {
+text-align: center;
+font-size: 50px;
+font-weight: bold;
+ margin-top: 80px;  margin-bottom: 60px;
+}
+.bottom-text {
+font-family: Georgia, serif;
+font-size: 29px;
+font-weight: bold;
+line-height: 1.1;
+}
+
+.bottom-text p {
+margin: 0;
+}
+.small-text {
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: normal;
+}
